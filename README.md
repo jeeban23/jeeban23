@@ -14,8 +14,14 @@ Welcome to my GitHub profile! I'm passionate about building modern websites, app
 
 🌐 Connect With Me
 
-""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)" (YOUR_LINKEDIN_PROFILE_URL)
-""GitHub" (https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)" (https://github.com/jeeban23)
+<p align="left">
+<a href="https://www.linkedin.com/in/jeebanjit-dhal-572747341/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+<a href="https://github.com/jeeban23">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+</p>
 
 💻 Tech Stack
 
