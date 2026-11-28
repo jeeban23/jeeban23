@@ -1,16 +1,49 @@
-## Hi there 👋
+👋 Hi, I'm Jeebanjit Dhal
 
-<!--
-**jeeban23/jeeban23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 B.Tech Student | Aspiring Full-Stack Developer | Tech Enthusiast
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm passionate about building modern websites, applications, and innovative technology solutions. I enjoy learning new technologies and turning creative ideas into real-world projects.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌟 About Me
+
+- 🎓 Computer Science Student
+- 💻 Interested in Web Development and Software Development
+- 🌱 Currently improving my programming and development skills
+- 🚀 Building real-world projects
+- 🤝 Open to collaboration and learning opportunities
+
+🌐 Connect With Me
+
+""LinkedIn" (https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)" (YOUR_LINKEDIN_PROFILE_URL)
+""GitHub" (https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github)" (https://github.com/jeeban23)
+
+💻 Tech Stack
+
+"C" (https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
+"Java" (https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+"Python" (https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+"Firebase" (https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+
+📊 GitHub Statistics
+
+"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=jeeban23&show_icons=true&theme=tokyonight)
+
+"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=jeeban23&layout=compact&theme=tokyonight)
+
+🔥 Contribution Streak
+
+"GitHub Streak" (https://streak-stats.demolab.com?user=jeeban23&theme=tokyonight)
+
+🚀 Featured Projects
+
+Check out my repositories to explore my latest projects and experiments.
+
+---
+
+💡 "Turning ideas into reality through code."
+
+⭐ Thanks for visiting my profile!
