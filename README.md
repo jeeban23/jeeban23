@@ -35,15 +35,19 @@ Welcome to my GitHub profile! I'm passionate about building modern websites, app
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
 </p>
-📊 GitHub Statistics
 
-"GitHub Stats" (https://github-readme-stats.vercel.app/api?username=jeeban23&show_icons=true&theme=tokyonight)
+## 📊 GitHub Statistics
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jeeban23&show_icons=true&theme=tokyonight" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeeban23&layout=compact&theme=tokyonight" width="48%" />
+</p>
 
-"Top Languages" (https://github-readme-stats.vercel.app/api/top-langs/?username=jeeban23&layout=compact&theme=tokyonight)
+## 🔥 Contribution Streak
 
-🔥 Contribution Streak
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=jeeban23&theme=tokyonight" width="70%" />
+</p>
 
-"GitHub Streak" (https://streak-stats.demolab.com?user=jeeban23&theme=tokyonight)
 
 🚀 Featured Projects
 
